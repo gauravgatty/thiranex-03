@@ -1,0 +1,31 @@
+EXPLORATORY DATA ANALYSIS REPORT
+
+1. Dataset Summary:
+       hours_studied  sleep_hours  attendance      marks
+count        8.00000     8.000000    8.000000   8.000000
+mean         4.50000     6.250000   77.500000  58.500000
+std          2.44949     1.035098   12.247449  15.343682
+min          1.00000     5.000000   60.000000  38.000000
+25%          2.75000     5.750000   68.750000  46.500000
+50%          4.50000     6.000000   77.500000  59.500000
+75%          6.25000     7.000000   86.250000  70.250000
+max          8.00000     8.000000   95.000000  78.000000
+
+2. Missing Values:
+hours_studied    0
+sleep_hours      0
+attendance       0
+marks            0
+dtype: int64
+
+3. Correlation Matrix:
+               hours_studied  sleep_hours  attendance     marks
+hours_studied       1.000000    -0.056344    1.000000  0.984456
+sleep_hours        -0.056344     1.000000   -0.056344  0.062963
+attendance          1.000000    -0.056344    1.000000  0.984456
+marks               0.984456     0.062963    0.984456  1.000000
+
+4. Key Insights:
+✔ Strong relationship between study hours and marks
+✔ Attendance significantly impacts marks
+✔ Sleep has moderate/low impact on marks
